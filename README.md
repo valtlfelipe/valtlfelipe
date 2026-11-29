@@ -10,10 +10,10 @@ I'm [Felipe](https://felipevm.com/), a Principal Software Engineer & Indie Dev.
 - **[garrytan/gstack](https://github.com/garrytan/gstack)** - Use Garry Tan&#39;s exact Claude Code setup: 23 opinionated tools that serve as CEO, Designer, Eng Manager, Release Manager, Doc Engineer, and QA (3 weeks ago)
 
 #### 🎧 Spotify recent tracks
+- [Feeling Blue by Futurezound, KARL KANE, FLX](https://open.spotify.com/track/4fhbJRw2i0XahYxVYno674)
+- [What A Feeling by Courtney Storm, Finley Brückner](https://open.spotify.com/track/1fAgHLsY3ErYpeGuvykOSw)
+- [With Me - Vocal Edit by Con&#39;s Universe, Sky Garden](https://open.spotify.com/track/0yb7Y8iW9p26IanKv6h5R6)
+- [With Me - Vocal Edit by Con&#39;s Universe, Sky Garden](https://open.spotify.com/track/0yb7Y8iW9p26IanKv6h5R6)
 - [Enough by le moon, LuvLess](https://open.spotify.com/track/38YFWXr5XUupJwP7x7aooY)
-- [Ghost Of You by Nick Raff](https://open.spotify.com/track/2gLALjSFB1F7TYm9GW2rcX)
-- [Dreaming In The Sky by Duce, LuvLess](https://open.spotify.com/track/1qnnYYVn4zEJgfLvZvq1H6)
-- [Up All Night by UPHORA, Olivion](https://open.spotify.com/track/7dComb4iIxOXcFGvOJEF33)
-- [Back To You by Sinova](https://open.spotify.com/track/6H1cVkJpZASpAoNgFpR9Ic)
 
 _Powered by [TuneFeed](https://tunefeed.app)_
