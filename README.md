@@ -10,10 +10,10 @@ I'm [Felipe](https://felipevm.com/), a Principal Software Engineer & Indie Dev.
 - **[garrytan/gstack](https://github.com/garrytan/gstack)** - Use Garry Tan&#39;s exact Claude Code setup: 23 opinionated tools that serve as CEO, Designer, Eng Manager, Release Manager, Doc Engineer, and QA (3 weeks ago)
 
 #### 🎧 Spotify recent tracks
-- [Closure by Massane, Benjamin Roustaing](https://open.spotify.com/track/4fAOR4ky2Rb9mn2uV5Me8O)
-- [Sweet Nothing by Ayla Sahar.](https://open.spotify.com/track/4Dn48LpYqWxxqgf8rgmF81)
-- [Lost In You by fwd/slash](https://open.spotify.com/track/76YExmGzDJqVdLXX4XZKIQ)
-- [Drive All Night by Leo Stannard, Banyan](https://open.spotify.com/track/31wPuZZK6eH4h1kgfM8HSp)
-- [Coming Home by WestCoast](https://open.spotify.com/track/4ie6j2G2ePn6b1OH1Ud7N4)
+- [Back At Dawn - Slowed by Nisho](https://open.spotify.com/track/3qenUPZBR2Pgi4jlpbHFhG)
+- [Light by Sickluv](https://open.spotify.com/track/0FN8Qgn2Pq5zrsfkJLWrBm)
+- [Inside My Head by Toby Rose, notes.](https://open.spotify.com/track/5s2ed5fqr4W0DQWAq1Rcwf)
+- [MINE by Mckay](https://open.spotify.com/track/4sVPOTgdwxkH0OtDhKDgYL)
+- [Open Your Eyes by Solae](https://open.spotify.com/track/6pCxoxek2U2gXpT2lP076q)
 
 _Powered by [TuneFeed](https://tunefeed.app)_
