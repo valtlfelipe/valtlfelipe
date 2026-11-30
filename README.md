@@ -10,10 +10,10 @@ I'm [Felipe](https://felipevm.com/), a Principal Software Engineer & Indie Dev.
 - **[garrytan/gstack](https://github.com/garrytan/gstack)** - Use Garry Tan&#39;s exact Claude Code setup: 23 opinionated tools that serve as CEO, Designer, Eng Manager, Release Manager, Doc Engineer, and QA (3 weeks ago)
 
 #### 🎧 Spotify recent tracks
-- [Feeling Blue by Futurezound, KARL KANE, FLX](https://open.spotify.com/track/4fhbJRw2i0XahYxVYno674)
-- [What A Feeling by Courtney Storm, Finley Brückner](https://open.spotify.com/track/1fAgHLsY3ErYpeGuvykOSw)
-- [With Me - Vocal Edit by Con&#39;s Universe, Sky Garden](https://open.spotify.com/track/0yb7Y8iW9p26IanKv6h5R6)
-- [With Me - Vocal Edit by Con&#39;s Universe, Sky Garden](https://open.spotify.com/track/0yb7Y8iW9p26IanKv6h5R6)
-- [Enough by le moon, LuvLess](https://open.spotify.com/track/38YFWXr5XUupJwP7x7aooY)
+- [Closure by Massane, Benjamin Roustaing](https://open.spotify.com/track/4fAOR4ky2Rb9mn2uV5Me8O)
+- [Sweet Nothing by Ayla Sahar.](https://open.spotify.com/track/4Dn48LpYqWxxqgf8rgmF81)
+- [Lost In You by fwd/slash](https://open.spotify.com/track/76YExmGzDJqVdLXX4XZKIQ)
+- [Drive All Night by Leo Stannard, Banyan](https://open.spotify.com/track/31wPuZZK6eH4h1kgfM8HSp)
+- [Coming Home by WestCoast](https://open.spotify.com/track/4ie6j2G2ePn6b1OH1Ud7N4)
 
 _Powered by [TuneFeed](https://tunefeed.app)_
