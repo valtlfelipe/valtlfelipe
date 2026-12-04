@@ -10,10 +10,10 @@ I'm [Felipe](https://felipevm.com/), a Principal Software Engineer & Indie Dev.
 - **[iamd3vil/blobasaur](https://github.com/iamd3vil/blobasaur)** - A Blob store based on SQLite compatible with Redis protocol (2 weeks ago)
 
 #### 🎧 Spotify recent tracks
-- [We Can Go - Slowed by Malia](https://open.spotify.com/track/2sHrrpJk6B7SEQyqlkmECZ)
-- [Loop In My Head by Miles Coast](https://open.spotify.com/track/6kzHo1bWt2PPOQvpJ7RgKW)
-- [Getaway Driver by Leviro](https://open.spotify.com/track/7Mxs6F9N3sOJSZ8XCbya3B)
-- [Crashing Slowly by SØR, blaank, Asphodelle](https://open.spotify.com/track/66zVlUXiUk8YNyqhr3g7gy)
-- [So Far Away by H:dn](https://open.spotify.com/track/1g0YfxzYh148PaS9gIvA1V)
+- [Starboy by Joshua Robbie, Valla Sabi](https://open.spotify.com/track/4MErWOCyWzjnJNH42sid8c)
+- [Left Me On Read by Ravelle](https://open.spotify.com/track/5AbtUyQfqvIFmnJ9e4g7xJ)
+- [THIS TIME - Slowed by AD](https://open.spotify.com/track/06p3aPzkrhhN6HfyTeevyg)
+- [Faya by Couchmood](https://open.spotify.com/track/0QqOCdzw6O9rzbTh3M7Ic1)
+- [Nothing Else Compares by Hobes](https://open.spotify.com/track/5Vpu50XIDx4MdTvbLcIflS)
 
 _Powered by [TuneFeed](https://tunefeed.app)_
