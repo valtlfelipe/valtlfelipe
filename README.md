@@ -10,10 +10,10 @@ I'm [Felipe](https://felipevm.com/), a Principal Software Engineer & Indie Dev.
 - **[iamd3vil/blobasaur](https://github.com/iamd3vil/blobasaur)** - A Blob store based on SQLite compatible with Redis protocol (2 weeks ago)
 
 #### 🎧 Spotify recent tracks
-- [Real Love by Rainshow](https://open.spotify.com/track/03c9pU2V5FWRz5ff43Hgvg)
-- [How Many Almosts by Nelo](https://open.spotify.com/track/28LzY87BR1PS7CHtKekzVx)
-- [Tell Me About by terro](https://open.spotify.com/track/1YlkdOga1GfwWrgKaQUfMl)
-- [We Can Go - Slowed by Malia](https://open.spotify.com/track/2sHrrpJk6B7SEQyqlkmECZ)
-- [Left Me On Read by Ravelle](https://open.spotify.com/track/5AbtUyQfqvIFmnJ9e4g7xJ)
+- [Party Rock Anthem by LMFAO, Lauren Bennett, GoonRock](https://open.spotify.com/track/7mitXLIMCflkhZiD34uEQI)
+- [Pumped Up Kicks by Foster The People](https://open.spotify.com/track/7w87IxuO7BDcJ3YUqCyMTT)
+- [Potential by sombr](https://open.spotify.com/track/4cpHvqL4dvporE8JlQwkec)
+- [We Found Love by Rihanna, Calvin Harris](https://open.spotify.com/track/0U10zFw4GlBacOy9VDGfGL)
+- [Outside (feat. Ellie Goulding) by Calvin Harris, Ellie Goulding](https://open.spotify.com/track/7MmG8p0F9N3C4AXdK6o6Eb)
 
 _Powered by [TuneFeed](https://tunefeed.app)_
