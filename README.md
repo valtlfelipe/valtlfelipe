@@ -10,10 +10,10 @@ I'm [Felipe](https://felipevm.com/), a Principal Software Engineer & Indie Dev.
 - **[iamd3vil/blobasaur](https://github.com/iamd3vil/blobasaur)** - A Blob store based on SQLite compatible with Redis protocol (2 weeks ago)
 
 #### 🎧 Spotify recent tracks
+- [Beautiful Things by Benson Boone](https://open.spotify.com/track/6tNQ70jh4OwmPGpYy6R2o9)
+- [Let Me Love You by DJ Snake, Justin Bieber](https://open.spotify.com/track/0lYBSQXN6rCTvUZvg9S0lU)
+- [So Far Away by H:dn](https://open.spotify.com/track/1g0YfxzYh148PaS9gIvA1V)
+- [I Feel It Coming by The Weeknd, Daft Punk](https://open.spotify.com/track/5GXAXm5YOmYT0kL5jHvYBt)
 - [Glad You Came by The Wanted](https://open.spotify.com/track/5yDL13y5giogKs2fSNf7sj)
-- [Nothing Breaks Like a Heart (feat. Miley Cyrus) by Mark Ronson, Miley Cyrus](https://open.spotify.com/track/27rdGxbavYJeBphck5MZAF)
-- [This Is What You Came For by Calvin Harris, Rihanna](https://open.spotify.com/track/0azC730Exh71aQlOt9Zj3y)
-- [I&#39;m Good (Blue) by David Guetta, Bebe Rexha](https://open.spotify.com/track/4uUG5RXrOk84mYEfFvj3cK)
-- [Levitating (feat. DaBaby) by Dua Lipa, DaBaby](https://open.spotify.com/track/5nujrmhLynf4yMoMtj8AQF)
 
 _Powered by [TuneFeed](https://tunefeed.app)_
