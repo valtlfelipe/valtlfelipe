@@ -10,10 +10,10 @@ I'm [Felipe](https://felipevm.com/), a Principal Software Engineer & Indie Dev.
 - **[iamd3vil/blobasaur](https://github.com/iamd3vil/blobasaur)** - A Blob store based on SQLite compatible with Redis protocol (2 weeks ago)
 
 #### 🎧 Spotify recent tracks
-- [Where Are Ü Now (with Justin Bieber) by Jack Ü, Skrillex, Diplo, Justin Bieber](https://open.spotify.com/track/66hayvUbTotekKU3H4ta1f)
-- [I Took A Pill In Ibiza - Seeb Remix by Mike Posner, Seeb](https://open.spotify.com/track/0vbtURX4qv1l7besfwmnD8)
-- [Ho Hey by The Lumineers](https://open.spotify.com/track/0DwClY2t9YAWHBROMIgrXb)
-- [The Fate of Ophelia by Taylor Swift](https://open.spotify.com/track/31TXxq8gfgYyrYClnYY48m)
-- [Fast Car by Jonas Blue, Dakota](https://open.spotify.com/track/1SN1vSPsr4V4tIUTR3s8YW)
+- [Peace Again by oskar med k](https://open.spotify.com/track/7pH4vvFfoZDTIY0sVFxvGq)
+- [When You&#39;re Around by H:dn](https://open.spotify.com/track/2qgxa2gYem0ndo3Wmwt0h2)
+- [All I Want by Aaron Decay](https://open.spotify.com/track/2175s7C071FJrMUVqt3X5E)
+- [Alive Again by ZOYA](https://open.spotify.com/track/39AC93N6SLOlMrUnmXCnRE)
+- [Better Alone by VEMØ](https://open.spotify.com/track/7edxooGWLOClaWhwvSLTsH)
 
 _Powered by [TuneFeed](https://tunefeed.app)_
