@@ -3,9 +3,9 @@
 I'm [Felipe](https://felipevm.com/), a Principal Software Engineer & Indie Dev.
 
 #### ⭐ Recent Stars
-- **[anomalyco/openmono](https://github.com/anomalyco/openmono)** - OpenMono, a monospace family for code and terminals. 90 styles, code ligatures, SIL OFL 1.1. (5 days ago)
-- **[tinygo-org/tinygo](https://github.com/tinygo-org/tinygo)** - Go compiler for small places. Microcontrollers, WebAssembly (WASM/WASI), and command-line tools. Based on LLVM. (5 days ago)
-- **[wazuh/wazuh](https://github.com/wazuh/wazuh)** - Wazuh - The Open Source Security Platform. Unified XDR and SIEM protection for endpoints and cloud workloads. (6 days ago)
+- **[anomalyco/openmono](https://github.com/anomalyco/openmono)** - OpenMono, a monospace family for code and terminals. 90 styles, code ligatures, SIL OFL 1.1. (6 days ago)
+- **[tinygo-org/tinygo](https://github.com/tinygo-org/tinygo)** - Go compiler for small places. Microcontrollers, WebAssembly (WASM/WASI), and command-line tools. Based on LLVM. (6 days ago)
+- **[wazuh/wazuh](https://github.com/wazuh/wazuh)** - Wazuh - The Open Source Security Platform. Unified XDR and SIEM protection for endpoints and cloud workloads. (1 week ago)
 - **[furkan-bayrak/lg-tv-blocklist](https://github.com/furkan-bayrak/lg-tv-blocklist)** - Curated DNS blocklist for LG webOS TV telemetry, ads and phone-home traffic (safe &#43; strict tiers) (2 weeks ago)
 - **[iamd3vil/blobasaur](https://github.com/iamd3vil/blobasaur)** - A Blob store based on SQLite compatible with Redis protocol (2 weeks ago)
 
