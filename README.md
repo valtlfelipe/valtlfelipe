@@ -10,10 +10,10 @@ I'm [Felipe](https://felipevm.com/), a Principal Software Engineer & Indie Dev.
 - **[wazuh/wazuh](https://github.com/wazuh/wazuh)** - Wazuh - The Open Source Security Platform. Unified XDR and SIEM protection for endpoints and cloud workloads. (1 week ago)
 
 #### 🎧 Spotify recent tracks
-- [Moments by NM](https://open.spotify.com/track/4cn04kdkmsMs2eyWuzNVol)
-- [Stay Close by Fleurs Avenue](https://open.spotify.com/track/0XARUP2jAUUTHBT4mSxjp1)
-- [RUN by Topsy Crettz](https://open.spotify.com/track/2drB2DZPhnFKlcoLGpiyQz)
-- [Wanna Be with You by Alex Martura](https://open.spotify.com/track/2h1f9N7sUkLi4Oedl1jPFb)
-- [Night After Night by oskar med k](https://open.spotify.com/track/1SgUgqLTmlFdSGM4gVyWHX)
+- [Ocean Eyes by Azeon.](https://open.spotify.com/track/6wZQluOAX2BohM2O2pNQzu)
+- [Let It Go by ZHIKO](https://open.spotify.com/track/14HZzY4EHU1ORPGMEQcOoh)
+- [I&#39;m Dark by Chloe](https://open.spotify.com/track/7iYWTD0dFjEnnNtJUS0x3N)
+- [I Cant Sleep by Berom Redheart](https://open.spotify.com/track/5EQd2PHoxVQoVx2BxD9CJY)
+- [Missing by Lea Ocean](https://open.spotify.com/track/4Ah5YgY0XXcS5ohxHN2xNF)
 
 _Powered by [TuneFeed](https://tunefeed.app)_
