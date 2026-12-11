@@ -10,10 +10,10 @@ I'm [Felipe](https://felipevm.com/), a Principal Software Engineer & Indie Dev.
 - **[anomalyco/openmono](https://github.com/anomalyco/openmono)** - OpenMono, a monospace family for code and terminals. 90 styles, code ligatures, SIL OFL 1.1. (1 week ago)
 
 #### 🎧 Spotify recent tracks
-- [please don´t back. by Ajaw Soul](https://open.spotify.com/track/2Al9ksNhuxFyd6wghcSRZr)
-- [Sun Rings by Tagavaka, Oliver Wickham](https://open.spotify.com/track/5j2NnNBum0Y3mBvDpGpKB3)
-- [Voices by Braxton, Lovlee](https://open.spotify.com/track/4PE4tn0QnrnctWGqhzDupa)
-- [Current by André Sobota](https://open.spotify.com/track/6AZfzjA2KJBsvRYrbI30Ql)
-- [Slow Dive by feva., Kanslor](https://open.spotify.com/track/3cBXxUJAmaGweJrYA4x4ut)
+- [breaking hearts by overtones](https://open.spotify.com/track/5wp1zaCPrJndbdDvyPHso1)
+- [In Your Love by Rules](https://open.spotify.com/track/0zP430NOZ4rxY65N61vPZS)
+- [In My Feelings by Edmundo Silva](https://open.spotify.com/track/7gG5hsOVJ0yiLMk5xVJvje)
+- [Make Me Feel Like (Don&#39;t Nobody Else) by NORRA](https://open.spotify.com/track/4oLNiCIVvGyoUt219VAshi)
+- [Chasing a Feeling by NM](https://open.spotify.com/track/7kyl9OyTzprxkMIyR91aow)
 
 _Powered by [TuneFeed](https://tunefeed.app)_
