@@ -10,10 +10,10 @@ I'm [Felipe](https://felipevm.com/), a Principal Software Engineer & Indie Dev.
 - **[open-southeners/ContainerApp](https://github.com/open-southeners/ContainerApp)** - Run, monitor, and manage Linux containers on your Mac from a native menu bar app and dashboard powered by Apple’s container (1 week ago)
 
 #### 🎧 Spotify recent tracks
-- [We Run by Small Town Kid](https://open.spotify.com/track/2ZGSXWF4H5HogHxtKbyckj)
-- [On My Mind by Bob Moses, Notre Dame](https://open.spotify.com/track/4OqCbJgaxx0VuL8Q7leohP)
-- [Give In by MIND](https://open.spotify.com/track/3wP52QOzRDhXbgkcdt2qd8)
-- [Hear Your Name by SØLUNA](https://open.spotify.com/track/6PVDMpcryJHliho27u0rzh)
-- [Bits of Hope - Extended by NOTSOBAD, MA:RK](https://open.spotify.com/track/0pnGee7CwKiBdt1gBWnAkX)
+- [Late Night Text by TWO OF YOU](https://open.spotify.com/track/2mNLH4gz0HmLa9CavgEMwg)
+- [Only One by Ian Storm, TWINNS](https://open.spotify.com/track/48Iln6lfR92o3YrOh0sRbw)
+- [Our Silence (Feels Like Something More) by Frank Incense](https://open.spotify.com/track/38vuJHCZhLmxBxz3jnBDKA)
+- [Anxious by LMA](https://open.spotify.com/track/3aJCptvVgNaluDATwFLfpu)
+- [No Love by BAF, Lost Synths](https://open.spotify.com/track/2WPiDW72KXrwYVyKq30jyo)
 
 _Powered by [TuneFeed](https://tunefeed.app)_
