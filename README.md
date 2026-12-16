@@ -10,10 +10,10 @@ I'm [Felipe](https://felipevm.com/), a Principal Software Engineer & Indie Dev.
 - **[open-southeners/ContainerApp](https://github.com/open-southeners/ContainerApp)** - Run, monitor, and manage Linux containers on your Mac from a native menu bar app and dashboard powered by Apple’s container (1 week ago)
 
 #### 🎧 Spotify recent tracks
-- [Late Night Text by TWO OF YOU](https://open.spotify.com/track/2mNLH4gz0HmLa9CavgEMwg)
-- [Only One by Ian Storm, TWINNS](https://open.spotify.com/track/48Iln6lfR92o3YrOh0sRbw)
-- [Our Silence (Feels Like Something More) by Frank Incense](https://open.spotify.com/track/38vuJHCZhLmxBxz3jnBDKA)
-- [Anxious by LMA](https://open.spotify.com/track/3aJCptvVgNaluDATwFLfpu)
-- [No Love by BAF, Lost Synths](https://open.spotify.com/track/2WPiDW72KXrwYVyKq30jyo)
+- [Take Me Here by Hafex, KARNE](https://open.spotify.com/track/1ROnIw2ZTIPWGBynQHMaM5)
+- [Drift Away by Don Cerise](https://open.spotify.com/track/0f8flHQFy6qWiGpveTC88Z)
+- [Falling Apart by ERIICE, Adlin](https://open.spotify.com/track/5s0wqC1qLjREgL30CgU0gL)
+- [Watch Me Shift by BOOTY LEAK, Yunay, Reapecks, JSPRADOS, Emily Esthela, last vice](https://open.spotify.com/track/3k6pyghgjGt9yTxvV7JDIK)
+- [Love U by NORRA](https://open.spotify.com/track/3hAEMnD6olqDSKFcFiZHop)
 
 _Powered by [TuneFeed](https://tunefeed.app)_
