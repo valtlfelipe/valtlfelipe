@@ -10,10 +10,10 @@ I'm [Felipe](https://felipevm.com/), a Principal Software Engineer & Indie Dev.
 - **[open-southeners/ContainerApp](https://github.com/open-southeners/ContainerApp)** - Run, monitor, and manage Linux containers on your Mac from a native menu bar app and dashboard powered by Apple’s container (1 week ago)
 
 #### 🎧 Spotify recent tracks
-- [Take Me Here by Hafex, KARNE](https://open.spotify.com/track/1ROnIw2ZTIPWGBynQHMaM5)
-- [Drift Away by Don Cerise](https://open.spotify.com/track/0f8flHQFy6qWiGpveTC88Z)
-- [Falling Apart by ERIICE, Adlin](https://open.spotify.com/track/5s0wqC1qLjREgL30CgU0gL)
-- [Watch Me Shift by BOOTY LEAK, Yunay, Reapecks, JSPRADOS, Emily Esthela, last vice](https://open.spotify.com/track/3k6pyghgjGt9yTxvV7JDIK)
-- [Love U by NORRA](https://open.spotify.com/track/3hAEMnD6olqDSKFcFiZHop)
+- [Lonely by Impani](https://open.spotify.com/track/7rqzXzw2qAsp44vY0lLEMg)
+- [Heart&#39;s On Fire by yïelii, Walk on Water](https://open.spotify.com/track/1Fu67Ke2z4UUCsveYruhFY)
+- [WHERE YOU AT? by Palm Brothers](https://open.spotify.com/track/2i7khGrwPbWSnkXAb4IzHH)
+- [Tidal Glow - Extended Mix by feva., Kanslor](https://open.spotify.com/track/2sqYg6yCG5lzuA3UcUqWgS)
+- [Recognize Me by Walk on Water, Alp Atesoglu](https://open.spotify.com/track/0stFG2Cjk3Rnbq4FZLsSCr)
 
 _Powered by [TuneFeed](https://tunefeed.app)_
