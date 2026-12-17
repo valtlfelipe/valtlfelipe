@@ -10,10 +10,10 @@ I'm [Felipe](https://felipevm.com/), a Principal Software Engineer & Indie Dev.
 - **[open-southeners/ContainerApp](https://github.com/open-southeners/ContainerApp)** - Run, monitor, and manage Linux containers on your Mac from a native menu bar app and dashboard powered by Apple’s container (1 week ago)
 
 #### 🎧 Spotify recent tracks
-- [Lonely by Impani](https://open.spotify.com/track/7rqzXzw2qAsp44vY0lLEMg)
-- [Heart&#39;s On Fire by yïelii, Walk on Water](https://open.spotify.com/track/1Fu67Ke2z4UUCsveYruhFY)
-- [WHERE YOU AT? by Palm Brothers](https://open.spotify.com/track/2i7khGrwPbWSnkXAb4IzHH)
-- [Tidal Glow - Extended Mix by feva., Kanslor](https://open.spotify.com/track/2sqYg6yCG5lzuA3UcUqWgS)
-- [Recognize Me by Walk on Water, Alp Atesoglu](https://open.spotify.com/track/0stFG2Cjk3Rnbq4FZLsSCr)
+- [BODY by Palm Brothers](https://open.spotify.com/track/50iAd2WtBdmlIoXLmbBSW7)
+- [Siki by Chris Keya](https://open.spotify.com/track/0CK9K2U6VU217Hl5YgSQ0q)
+- [Out Tonight by Alp Atesoglu](https://open.spotify.com/track/2KUFUR046Wm7fvJU9ck4ck)
+- [TAKE NO MO by Palm Monkey, Nomadique](https://open.spotify.com/track/5ydmJdXZ3PEWNuZdmQBgXE)
+- [Slow Dive by feva., Kanslor](https://open.spotify.com/track/3cBXxUJAmaGweJrYA4x4ut)
 
 _Powered by [TuneFeed](https://tunefeed.app)_
