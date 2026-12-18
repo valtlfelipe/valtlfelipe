@@ -10,10 +10,10 @@ I'm [Felipe](https://felipevm.com/), a Principal Software Engineer & Indie Dev.
 - **[open-southeners/ContainerApp](https://github.com/open-southeners/ContainerApp)** - Run, monitor, and manage Linux containers on your Mac from a native menu bar app and dashboard powered by Apple’s container (1 week ago)
 
 #### 🎧 Spotify recent tracks
-- [BODY by Palm Brothers](https://open.spotify.com/track/50iAd2WtBdmlIoXLmbBSW7)
-- [Siki by Chris Keya](https://open.spotify.com/track/0CK9K2U6VU217Hl5YgSQ0q)
-- [Out Tonight by Alp Atesoglu](https://open.spotify.com/track/2KUFUR046Wm7fvJU9ck4ck)
-- [TAKE NO MO by Palm Monkey, Nomadique](https://open.spotify.com/track/5ydmJdXZ3PEWNuZdmQBgXE)
-- [Slow Dive by feva., Kanslor](https://open.spotify.com/track/3cBXxUJAmaGweJrYA4x4ut)
+- [HEARTS DON’T LIE. by Loud Luxury, Brando](https://open.spotify.com/track/5iz7S13R8nQmXNtzRCXVb2)
+- [Piece of Your Love by MEDUZA, Chromeo](https://open.spotify.com/track/0MmSOjUpkoSu8WePBIzH88)
+- [DON&#39;T SAY SORRY by Łaszewo](https://open.spotify.com/track/1KAlQvQPoaGnxKzLRvXfoZ)
+- [Nobody Can Know Me Like You Do by Mura Masa](https://open.spotify.com/track/0drT8Zlv5uzrQMAKNzDq2u)
+- [Elasticated by Leon Lour, Darla Jade](https://open.spotify.com/track/5wU4C7DWEwcJvBq73oEsE2)
 
 _Powered by [TuneFeed](https://tunefeed.app)_
