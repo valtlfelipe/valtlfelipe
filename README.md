@@ -10,10 +10,10 @@ I'm [Felipe](https://felipevm.com/), a Principal Software Engineer & Indie Dev.
 - **[open-southeners/ContainerApp](https://github.com/open-southeners/ContainerApp)** - Run, monitor, and manage Linux containers on your Mac from a native menu bar app and dashboard powered by Apple’s container (1 week ago)
 
 #### 🎧 Spotify recent tracks
-- [So Far Away by H:dn](https://open.spotify.com/track/1g0YfxzYh148PaS9gIvA1V)
-- [Obsession (feat. Ty Dolla $ign) by MK, Ty Dolla $ign](https://open.spotify.com/track/25LJMxtrq4cXdxSiLiQW3j)
-- [Whole Room Dancing by Riva Starr, Adam Port, JRM](https://open.spotify.com/track/4H7K86ED2CD527gllnpF0F)
-- [Ain&#39;t In LA - Coachella 2016 Remix by ADÉLA, Dylan Brady](https://open.spotify.com/track/4Ev2R78P8cMZcdmv3RCUlI)
-- [Got To Do by Disco Lines](https://open.spotify.com/track/3JGVhjbPvMdxKqDE7NDJEK)
+- [Diamonds On The Inside by Ben Harper](https://open.spotify.com/track/6FvtSHS3hzjS8itHJPRzoJ)
+- [Better Together by Jack Johnson](https://open.spotify.com/track/2iXdwVdzA0KrI2Q0iZNJbX)
+- [I&#39;m Yours by Jason Mraz](https://open.spotify.com/track/1EzrEOXmMH3G43AXT1y7pA)
+- [Calm Down (with Selena Gomez) by Rema, Selena Gomez](https://open.spotify.com/track/0WtM2NBVQNNJLh6scP13H8)
+- [Say You Won&#39;t Let Go by James Arthur](https://open.spotify.com/track/5uCax9HTNlzGybIStD3vDh)
 
 _Powered by [TuneFeed](https://tunefeed.app)_
