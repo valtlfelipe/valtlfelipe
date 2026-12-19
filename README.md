@@ -10,10 +10,10 @@ I'm [Felipe](https://felipevm.com/), a Principal Software Engineer & Indie Dev.
 - **[open-southeners/ContainerApp](https://github.com/open-southeners/ContainerApp)** - Run, monitor, and manage Linux containers on your Mac from a native menu bar app and dashboard powered by Apple’s container (1 week ago)
 
 #### 🎧 Spotify recent tracks
-- [BE MY LOVER by Dallas Austin, Felix Da Housecat, Darlene McCoy](https://open.spotify.com/track/4qUwfqV0XXJP4VWPlM4J4D)
-- [Peace &amp; Patience by Jazzy](https://open.spotify.com/track/5fdyY4Pm6lbuMJ1pjT88gN)
-- [wanna wait by Two Friends, Zeke Finn](https://open.spotify.com/track/2LSAdHJqP7De5AEgbtkDZJ)
-- [Come Alive by TELYKAST, Hayley May](https://open.spotify.com/track/4LjYLvTA3b6TWrFZqblv2U)
-- [In My Aura by Topic](https://open.spotify.com/track/6WSMienBYa0oo8ZtUyhQOa)
+- [Before You Know It by Kygo, Ava Max](https://open.spotify.com/track/0IEKKqwiTDVh6I3M9XlrAQ)
+- [Here &amp; Now by Hayden James, Maria Hazell](https://open.spotify.com/track/5r51JWgvnz3E3MT06adcCw)
+- [Sweet Tooth by Gus Dapperton, Ledbyher](https://open.spotify.com/track/5qOFirGHlFXnfLc7r6pCSV)
+- [La Dolce Vita by Clean Bandit, TÄRA](https://open.spotify.com/track/3OfzppfFlwPuHvFjsTe6d1)
+- [Time After Time by Cyndi Lauper, CYRIL, Tones And I](https://open.spotify.com/track/4ldTexWwh69o6yrBaho5e2)
 
 _Powered by [TuneFeed](https://tunefeed.app)_
