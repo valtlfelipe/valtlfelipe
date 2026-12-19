@@ -10,10 +10,10 @@ I'm [Felipe](https://felipevm.com/), a Principal Software Engineer & Indie Dev.
 - **[open-southeners/ContainerApp](https://github.com/open-southeners/ContainerApp)** - Run, monitor, and manage Linux containers on your Mac from a native menu bar app and dashboard powered by Apple’s container (1 week ago)
 
 #### 🎧 Spotify recent tracks
-- [Before You Know It by Kygo, Ava Max](https://open.spotify.com/track/0IEKKqwiTDVh6I3M9XlrAQ)
-- [Here &amp; Now by Hayden James, Maria Hazell](https://open.spotify.com/track/5r51JWgvnz3E3MT06adcCw)
-- [Sweet Tooth by Gus Dapperton, Ledbyher](https://open.spotify.com/track/5qOFirGHlFXnfLc7r6pCSV)
-- [La Dolce Vita by Clean Bandit, TÄRA](https://open.spotify.com/track/3OfzppfFlwPuHvFjsTe6d1)
-- [Time After Time by Cyndi Lauper, CYRIL, Tones And I](https://open.spotify.com/track/4ldTexWwh69o6yrBaho5e2)
+- [So Far Away by H:dn](https://open.spotify.com/track/1g0YfxzYh148PaS9gIvA1V)
+- [Obsession (feat. Ty Dolla $ign) by MK, Ty Dolla $ign](https://open.spotify.com/track/25LJMxtrq4cXdxSiLiQW3j)
+- [Whole Room Dancing by Riva Starr, Adam Port, JRM](https://open.spotify.com/track/4H7K86ED2CD527gllnpF0F)
+- [Ain&#39;t In LA - Coachella 2016 Remix by ADÉLA, Dylan Brady](https://open.spotify.com/track/4Ev2R78P8cMZcdmv3RCUlI)
+- [Got To Do by Disco Lines](https://open.spotify.com/track/3JGVhjbPvMdxKqDE7NDJEK)
 
 _Powered by [TuneFeed](https://tunefeed.app)_
