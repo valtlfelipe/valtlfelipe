@@ -10,10 +10,10 @@ I'm [Felipe](https://felipevm.com/), a Principal Software Engineer & Indie Dev.
 - **[open-southeners/ContainerApp](https://github.com/open-southeners/ContainerApp)** - Run, monitor, and manage Linux containers on your Mac from a native menu bar app and dashboard powered by Apple’s container (1 week ago)
 
 #### 🎧 Spotify recent tracks
+- [Tell Me Why - James Carter Remix by Supermode, James Carter](https://open.spotify.com/track/2nNhJdmG0qEI096xXuC0kr)
+- [Cosmic by Celine Wanyi](https://open.spotify.com/track/7dTVx630q32E7NBBylFnfG)
+- [So Far Away by H:dn](https://open.spotify.com/track/1g0YfxzYh148PaS9gIvA1V)
+- [Like I&#39;m Gonna Lose You (feat. John Legend) by Meghan Trainor, John Legend](https://open.spotify.com/track/2YlZnw2ikdb837oKMKjBkW)
 - [Peaches (feat. Daniel Caesar &amp; Giveon) by Justin Bieber, Daniel Caesar, GIVĒON](https://open.spotify.com/track/4iJyoBOLtHqaGxP12qzhQI)
-- [Sol Loiro by Armandinho](https://open.spotify.com/track/6vKuj6jriwIdnuAjR7UAmD)
-- [Someone You Loved by Lewis Capaldi](https://open.spotify.com/track/7qEHsqek33rTcFNT9PFqLf)
-- [Lucky by Jason Mraz, Colbie Caillat](https://open.spotify.com/track/2qLMf6TuEC3ruGJg4SMMN6)
-- [Amores E Flores by Melim](https://open.spotify.com/track/5rRpDkzRMwGViXM0jYd5ye)
 
 _Powered by [TuneFeed](https://tunefeed.app)_
