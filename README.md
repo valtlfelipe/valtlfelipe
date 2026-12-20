@@ -10,10 +10,10 @@ I'm [Felipe](https://felipevm.com/), a Principal Software Engineer & Indie Dev.
 - **[open-southeners/ContainerApp](https://github.com/open-southeners/ContainerApp)** - Run, monitor, and manage Linux containers on your Mac from a native menu bar app and dashboard powered by Apple’s container (1 week ago)
 
 #### 🎧 Spotify recent tracks
-- [Até O Fim by MENSANA](https://open.spotify.com/track/4jOmD2vMdWY80Dq1aFmMFh)
-- [Ela Une Todas As Coisas by Jorge Vercillo](https://open.spotify.com/track/13OZ9w1rDofxqMIixfTxlc)
-- [Eu Te Devoro by Melim](https://open.spotify.com/track/4ZKOsDXOp7eQqhIdBcuc5j)
-- [Anti-Hero by Taylor Swift](https://open.spotify.com/track/5qIHFdkW6phMsTZlN2g8Lc)
-- [Geleira do tempo by ANAVITÓRIA, Jorge &amp; Mateus](https://open.spotify.com/track/4ziqkaBXfo4GrmuF0gsNyi)
+- [Peaches (feat. Daniel Caesar &amp; Giveon) by Justin Bieber, Daniel Caesar, GIVĒON](https://open.spotify.com/track/4iJyoBOLtHqaGxP12qzhQI)
+- [Sol Loiro by Armandinho](https://open.spotify.com/track/6vKuj6jriwIdnuAjR7UAmD)
+- [Someone You Loved by Lewis Capaldi](https://open.spotify.com/track/7qEHsqek33rTcFNT9PFqLf)
+- [Lucky by Jason Mraz, Colbie Caillat](https://open.spotify.com/track/2qLMf6TuEC3ruGJg4SMMN6)
+- [Amores E Flores by Melim](https://open.spotify.com/track/5rRpDkzRMwGViXM0jYd5ye)
 
 _Powered by [TuneFeed](https://tunefeed.app)_
