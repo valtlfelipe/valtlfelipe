@@ -10,10 +10,10 @@ I'm [Felipe](https://felipevm.com/), a Principal Software Engineer & Indie Dev.
 - **[open-southeners/ContainerApp](https://github.com/open-southeners/ContainerApp)** - Run, monitor, and manage Linux containers on your Mac from a native menu bar app and dashboard powered by Apple’s container (1 week ago)
 
 #### 🎧 Spotify recent tracks
-- [So Far Away by H:dn](https://open.spotify.com/track/1g0YfxzYh148PaS9gIvA1V)
-- [My Own Shade by Nighth4wk](https://open.spotify.com/track/1DNloruStbN5NCfrf2xpjr)
-- [Waikiki Sunset by Per Nord](https://open.spotify.com/track/0e4miK79r4YoFzXUZFEN6H)
-- [The Next Day by Markeny](https://open.spotify.com/track/50vCzPwRjA6OgrRztGb4Bd)
-- [Between the Stars by Max Freegrant, Slow Fish](https://open.spotify.com/track/3sDuC7nZyIUfjb2cSLagL0)
+- [Enjoy the Silence by Aria Kent](https://open.spotify.com/track/0ZTmo2SZZeqlhVJEopR8Fy)
+- [Back a Yaad by MASTAFRIK](https://open.spotify.com/track/1l0ZAcltzwtQ6QawaCYQCo)
+- [Bang by Dr.Laylow, Afrolektra](https://open.spotify.com/track/7w2gBwnlEqDjmelcfaiPkJ)
+- [Good Love by Chrissy Meechan, Rafiella](https://open.spotify.com/track/7grottCyxVGOvyn0utonJt)
+- [The Mood by All Is Fine, Vinil](https://open.spotify.com/track/1PGJS2TlYiSy3rIhItf2e4)
 
 _Powered by [TuneFeed](https://tunefeed.app)_
