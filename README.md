@@ -10,10 +10,10 @@ I'm [Felipe](https://felipevm.com/), a Principal Software Engineer & Indie Dev.
 - **[open-southeners/ContainerApp](https://github.com/open-southeners/ContainerApp)** - Run, monitor, and manage Linux containers on your Mac from a native menu bar app and dashboard powered by Apple’s container (2 weeks ago)
 
 #### 🎧 Spotify recent tracks
+- [Where You Are by Malteo](https://open.spotify.com/track/2sUGl2JBk6ZlgUsGYVbis4)
+- [My Motivation (feat. NAIIM) by DJ LEWIS, Daytona, NAIIM](https://open.spotify.com/track/2JZHtLw2uT5vWEhpFCBSv9)
+- [How You Wine by Don Cerise](https://open.spotify.com/track/5tmRlMUDOMP7xqjK03dgRF)
+- [I Don&#39;t Wanna Wake - Slowed by Nouraï](https://open.spotify.com/track/2JEeS2aF49v5ryHWb2KhwR)
 - [Glory of Love by Bren Lock, St. Terrible](https://open.spotify.com/track/1uchVmCR2ivur4YlQ5Fnc4)
-- [Enjoy the Silence by Aria Kent](https://open.spotify.com/track/0ZTmo2SZZeqlhVJEopR8Fy)
-- [Back a Yaad by MASTAFRIK](https://open.spotify.com/track/1l0ZAcltzwtQ6QawaCYQCo)
-- [Bang by Dr.Laylow, Afrolektra](https://open.spotify.com/track/7w2gBwnlEqDjmelcfaiPkJ)
-- [Good Love by Chrissy Meechan, Rafiella](https://open.spotify.com/track/7grottCyxVGOvyn0utonJt)
 
 _Powered by [TuneFeed](https://tunefeed.app)_
