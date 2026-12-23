@@ -10,10 +10,10 @@ I'm [Felipe](https://felipevm.com/), a Principal Software Engineer & Indie Dev.
 - **[open-southeners/ContainerApp](https://github.com/open-southeners/ContainerApp)** - Run, monitor, and manage Linux containers on your Mac from a native menu bar app and dashboard powered by Apple’s container (2 weeks ago)
 
 #### 🎧 Spotify recent tracks
-- [Promises (with Sam Smith) by Calvin Harris, Sam Smith, Jessie Reyez](https://open.spotify.com/track/5N5k9nd479b1xpDZ4usjrg)
-- [Dancing With A Stranger (with Normani) by Sam Smith, Normani](https://open.spotify.com/track/6Qs4SXO9dwPj5GKvVOv8Ki)
-- [Sparks by keruvin, bl.](https://open.spotify.com/track/4CQQHNjPI2eGGb6RknJa1U)
-- [Makes me feel - Sped up by dj kivalan](https://open.spotify.com/track/5Ah6zP9JrguzbMDOBdS3s1)
-- [Makes me feel - Sped up by dj kivalan](https://open.spotify.com/track/5Ah6zP9JrguzbMDOBdS3s1)
+- [Let You Love Me by Rita Ora](https://open.spotify.com/track/5Fla3zyOCcIRqrDoKLU0DP)
+- [Baby, You Make Me Crazy by Sam Smith](https://open.spotify.com/track/1p1SbqeipOd4ezKUpxqaz6)
+- [Close To Me (with Diplo) (feat. Swae Lee) by Ellie Goulding, Diplo, Swae Lee](https://open.spotify.com/track/5JEx7HbmvHQQswJCsoo9rA)
+- [Lucky Strike by Troye Sivan](https://open.spotify.com/track/4RoArPM0AsuW3h8hW8xtnr)
+- [Lost In Japan by Shawn Mendes](https://open.spotify.com/track/79esEXlqqmq0GPz0xQSZTV)
 
 _Powered by [TuneFeed](https://tunefeed.app)_
