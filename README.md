@@ -10,10 +10,10 @@ I'm [Felipe](https://felipevm.com/), a Principal Software Engineer & Indie Dev.
 - **[open-southeners/ContainerApp](https://github.com/open-southeners/ContainerApp)** - Run, monitor, and manage Linux containers on your Mac from a native menu bar app and dashboard powered by Apple’s container (2 weeks ago)
 
 #### 🎧 Spotify recent tracks
-- [On The Ground by oskar med k](https://open.spotify.com/track/2zX2viSugU43hOWCZvLiXi)
-- [Strings Attached - Extended by Nu Aspect, Arkaden, Sam Welch](https://open.spotify.com/track/68FcC7rZFftR7krAKayPlq)
-- [So Far Away by H:dn](https://open.spotify.com/track/1g0YfxzYh148PaS9gIvA1V)
-- [Girls Like You (feat. Cardi B) - Cardi B Version by Maroon 5, Cardi B](https://open.spotify.com/track/7fa9MBXhVfQ8P8Df9OEbD8)
-- [Let You Love Me by Rita Ora](https://open.spotify.com/track/5Fla3zyOCcIRqrDoKLU0DP)
+- [Anxiety by Doechii](https://open.spotify.com/track/1musbempyJAw5gfSKZHXP9)
+- [I&#39;m Good (Blue) by David Guetta, Bebe Rexha](https://open.spotify.com/track/4uUG5RXrOk84mYEfFvj3cK)
+- [Lean On by Major Lazer, DJ Snake, MØ](https://open.spotify.com/track/2YWjW3wwQIBLNhxWKBQd16)
+- [Berghain by ROSALÍA, Björk, Yves Tumor](https://open.spotify.com/track/6V4ntlX6608rd3Ec5SpVhj)
+- [Running Up That Hill (A Deal With God) by Kate Bush](https://open.spotify.com/track/1PtQJZVZIdWIYdARpZRDFO)
 
 _Powered by [TuneFeed](https://tunefeed.app)_
