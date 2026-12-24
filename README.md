@@ -10,10 +10,10 @@ I'm [Felipe](https://felipevm.com/), a Principal Software Engineer & Indie Dev.
 - **[open-southeners/ContainerApp](https://github.com/open-southeners/ContainerApp)** - Run, monitor, and manage Linux containers on your Mac from a native menu bar app and dashboard powered by Apple’s container (2 weeks ago)
 
 #### 🎧 Spotify recent tracks
-- [Anxiety by Doechii](https://open.spotify.com/track/1musbempyJAw5gfSKZHXP9)
-- [I&#39;m Good (Blue) by David Guetta, Bebe Rexha](https://open.spotify.com/track/4uUG5RXrOk84mYEfFvj3cK)
-- [Lean On by Major Lazer, DJ Snake, MØ](https://open.spotify.com/track/2YWjW3wwQIBLNhxWKBQd16)
-- [Berghain by ROSALÍA, Björk, Yves Tumor](https://open.spotify.com/track/6V4ntlX6608rd3Ec5SpVhj)
-- [Running Up That Hill (A Deal With God) by Kate Bush](https://open.spotify.com/track/1PtQJZVZIdWIYdARpZRDFO)
+- [Sleigh Ride by The Ronettes](https://open.spotify.com/track/5ASM6Qjiav2xPe7gRkQMsQ)
+- [Hallelujah by Pentatonix](https://open.spotify.com/track/0HZk0QsXPhMNAWNDR3rYE8)
+- [Carol of the Bells (From &#34;Home Alone&#34; Soundtrack) by John Williams](https://open.spotify.com/track/4tHqQMWSqmL6YjXwsqthDI)
+- [The Christmas Song (Merry Christmas To You) by Nat King Cole](https://open.spotify.com/track/4PS1e8f2LvuTFgUs1Cn3ON)
+- [2000 Miles - Spotify Singles Holiday by Freya Skye](https://open.spotify.com/track/1HftwnsmpwF97Q3hnbyYWg)
 
 _Powered by [TuneFeed](https://tunefeed.app)_
