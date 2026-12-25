@@ -10,10 +10,10 @@ I'm [Felipe](https://felipevm.com/), a Principal Software Engineer & Indie Dev.
 - **[open-southeners/ContainerApp](https://github.com/open-southeners/ContainerApp)** - Run, monitor, and manage Linux containers on your Mac from a native menu bar app and dashboard powered by Apple’s container (2 weeks ago)
 
 #### 🎧 Spotify recent tracks
-- [Sleigh Ride by The Ronettes](https://open.spotify.com/track/5ASM6Qjiav2xPe7gRkQMsQ)
-- [Hallelujah by Pentatonix](https://open.spotify.com/track/0HZk0QsXPhMNAWNDR3rYE8)
-- [Carol of the Bells (From &#34;Home Alone&#34; Soundtrack) by John Williams](https://open.spotify.com/track/4tHqQMWSqmL6YjXwsqthDI)
-- [The Christmas Song (Merry Christmas To You) by Nat King Cole](https://open.spotify.com/track/4PS1e8f2LvuTFgUs1Cn3ON)
-- [2000 Miles - Spotify Singles Holiday by Freya Skye](https://open.spotify.com/track/1HftwnsmpwF97Q3hnbyYWg)
+- [The Fate of Ophelia by Taylor Swift](https://open.spotify.com/track/31TXxq8gfgYyrYClnYY48m)
+- [Cold Water (feat. Justin Bieber &amp; MØ) by Major Lazer, Justin Bieber, MØ](https://open.spotify.com/track/6Bjtr3tPdto5nyuLYf61sN)
+- [Stressed Out by Twenty One Pilots](https://open.spotify.com/track/3CRDbSIZ4r5MsZ0YwxuEkn)
+- [Dusk Till Dawn (feat. Sia) - Radio Edit by ZAYN, Sia](https://open.spotify.com/track/1j4kHkkpqZRBwE0A4CN4Yv)
+- [Love On The Brain by Rihanna](https://open.spotify.com/track/5oO3drDxtziYU2H1X23ZIp)
 
 _Powered by [TuneFeed](https://tunefeed.app)_
