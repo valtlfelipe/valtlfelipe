@@ -10,10 +10,10 @@ I'm [Felipe](https://felipevm.com/), a Principal Software Engineer & Indie Dev.
 - **[open-southeners/ContainerApp](https://github.com/open-southeners/ContainerApp)** - Run, monitor, and manage Linux containers on your Mac from a native menu bar app and dashboard powered by Apple’s container (2 weeks ago)
 
 #### 🎧 Spotify recent tracks
-- [Want to Want Me by Jason Derulo](https://open.spotify.com/track/7oGZAicScQt96OAW4AruYy)
-- [Messy by Lola Young](https://open.spotify.com/track/2YuUy4hBCVm4L5IRHu0iVl)
-- [Shivers by Ed Sheeran](https://open.spotify.com/track/50nfwKoDiSYg8zOCREWAm5)
-- [Espresso by Sabrina Carpenter](https://open.spotify.com/track/2qSkIjg1o9h3YT9RAgYN75)
-- [Fame is a Gun by Addison Rae](https://open.spotify.com/track/7B3BwNecBhKvNwSMOOl7Gk)
+- [Are You With Me by Lost Frequencies](https://open.spotify.com/track/4255amV4enzl28KAn16rUO)
+- [We Are Young (feat. Janelle Monáe) by fun., Janelle Monáe](https://open.spotify.com/track/5rgy6ghBq1eRApCkeUdJXf)
+- [Calm Down (with Selena Gomez) by Rema, Selena Gomez](https://open.spotify.com/track/0WtM2NBVQNNJLh6scP13H8)
+- [Without Me by Halsey](https://open.spotify.com/track/6FZDfxM3a3UCqtzo5pxSLZ)
+- [Without Me by Halsey](https://open.spotify.com/track/6FZDfxM3a3UCqtzo5pxSLZ)
 
 _Powered by [TuneFeed](https://tunefeed.app)_
