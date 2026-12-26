@@ -10,10 +10,10 @@ I'm [Felipe](https://felipevm.com/), a Principal Software Engineer & Indie Dev.
 - **[open-southeners/ContainerApp](https://github.com/open-southeners/ContainerApp)** - Run, monitor, and manage Linux containers on your Mac from a native menu bar app and dashboard powered by Apple’s container (2 weeks ago)
 
 #### 🎧 Spotify recent tracks
-- [The Fate of Ophelia by Taylor Swift](https://open.spotify.com/track/31TXxq8gfgYyrYClnYY48m)
-- [Cold Water (feat. Justin Bieber &amp; MØ) by Major Lazer, Justin Bieber, MØ](https://open.spotify.com/track/6Bjtr3tPdto5nyuLYf61sN)
-- [Stressed Out by Twenty One Pilots](https://open.spotify.com/track/3CRDbSIZ4r5MsZ0YwxuEkn)
-- [Dusk Till Dawn (feat. Sia) - Radio Edit by ZAYN, Sia](https://open.spotify.com/track/1j4kHkkpqZRBwE0A4CN4Yv)
-- [Love On The Brain by Rihanna](https://open.spotify.com/track/5oO3drDxtziYU2H1X23ZIp)
+- [Want to Want Me by Jason Derulo](https://open.spotify.com/track/7oGZAicScQt96OAW4AruYy)
+- [Messy by Lola Young](https://open.spotify.com/track/2YuUy4hBCVm4L5IRHu0iVl)
+- [Shivers by Ed Sheeran](https://open.spotify.com/track/50nfwKoDiSYg8zOCREWAm5)
+- [Espresso by Sabrina Carpenter](https://open.spotify.com/track/2qSkIjg1o9h3YT9RAgYN75)
+- [Fame is a Gun by Addison Rae](https://open.spotify.com/track/7B3BwNecBhKvNwSMOOl7Gk)
 
 _Powered by [TuneFeed](https://tunefeed.app)_
