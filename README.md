@@ -10,10 +10,10 @@ I'm [Felipe](https://felipevm.com/), a Principal Software Engineer & Indie Dev.
 - **[open-southeners/ContainerApp](https://github.com/open-southeners/ContainerApp)** - Run, monitor, and manage Linux containers on your Mac from a native menu bar app and dashboard powered by Apple’s container (2 weeks ago)
 
 #### 🎧 Spotify recent tracks
-- [Party In The U.S.A. by Miley Cyrus](https://open.spotify.com/track/3E7dfMvvCLUddWissuqMwr)
-- [Blank Space by Taylor Swift](https://open.spotify.com/track/1u8c2t2Cy7UBoG4ArRcF5g)
-- [Sugar by Maroon 5](https://open.spotify.com/track/2iuZJX9X9P0GKaE93xcPjk)
-- [Viva La Vida by Coldplay](https://open.spotify.com/track/1mea3bSkSGXuIRvnydlB5b)
-- [Umbrella by Rihanna, JAŸ-Z](https://open.spotify.com/track/49FYlytm3dAAraYgpoJZux)
+- [Stronger (What Doesn&#39;t Kill You) by Kelly Clarkson](https://open.spotify.com/track/1nInOsHbtotAmEOQhtvnzP)
+- [Wannabe by Spice Girls](https://open.spotify.com/track/1Je1IMUlBXcx1Fz0WE7oPT)
+- [Drag Me Down by One Direction](https://open.spotify.com/track/2K87XMYnUMqLcX3zvtAF4G)
+- [I Knew You Were Trouble. by Taylor Swift](https://open.spotify.com/track/6FB3v4YcR57y4tXFcdxI1E)
+- [As It Was by Harry Styles](https://open.spotify.com/track/4Dvkj6JhhA12EX05fT7y2e)
 
 _Powered by [TuneFeed](https://tunefeed.app)_
