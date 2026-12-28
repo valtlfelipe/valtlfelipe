@@ -10,10 +10,10 @@ I'm [Felipe](https://felipevm.com/), a Principal Software Engineer & Indie Dev.
 - **[open-southeners/ContainerApp](https://github.com/open-southeners/ContainerApp)** - Run, monitor, and manage Linux containers on your Mac from a native menu bar app and dashboard powered by Apple’s container (2 weeks ago)
 
 #### 🎧 Spotify recent tracks
-- [Stronger (What Doesn&#39;t Kill You) by Kelly Clarkson](https://open.spotify.com/track/1nInOsHbtotAmEOQhtvnzP)
-- [Wannabe by Spice Girls](https://open.spotify.com/track/1Je1IMUlBXcx1Fz0WE7oPT)
-- [Drag Me Down by One Direction](https://open.spotify.com/track/2K87XMYnUMqLcX3zvtAF4G)
-- [I Knew You Were Trouble. by Taylor Swift](https://open.spotify.com/track/6FB3v4YcR57y4tXFcdxI1E)
-- [As It Was by Harry Styles](https://open.spotify.com/track/4Dvkj6JhhA12EX05fT7y2e)
+- [Paris by The Chainsmokers](https://open.spotify.com/track/15vzANxN8G9wWfwAJLLMCg)
+- [Give Me Everything (feat. Nayer) by Pitbull, AFROJACK, Ne-Yo, Nayer](https://open.spotify.com/track/4QNpBfC0zvjKqPJcyqBy9W)
+- [How Deep Is Your Love by Calvin Harris, Disciples](https://open.spotify.com/track/22mek4IiqubGD9ctzxc69s)
+- [RIGHT NEXT TO YOU by Dante Rivera](https://open.spotify.com/track/1FEciCtQ1G2eYXEcY6IO6x)
+- [Blame (feat. John Newman) by Calvin Harris, John Newman](https://open.spotify.com/track/07nH4ifBxUB4lZcsf44Brn)
 
 _Powered by [TuneFeed](https://tunefeed.app)_
