@@ -10,10 +10,10 @@ I'm [Felipe](https://felipevm.com/), a Principal Software Engineer & Indie Dev.
 - **[open-southeners/ContainerApp](https://github.com/open-southeners/ContainerApp)** - Run, monitor, and manage Linux containers on your Mac from a native menu bar app and dashboard powered by Apple’s container (3 weeks ago)
 
 #### 🎧 Spotify recent tracks
-- [Paris by The Chainsmokers](https://open.spotify.com/track/15vzANxN8G9wWfwAJLLMCg)
-- [Give Me Everything (feat. Nayer) by Pitbull, AFROJACK, Ne-Yo, Nayer](https://open.spotify.com/track/4QNpBfC0zvjKqPJcyqBy9W)
-- [How Deep Is Your Love by Calvin Harris, Disciples](https://open.spotify.com/track/22mek4IiqubGD9ctzxc69s)
-- [RIGHT NEXT TO YOU by Dante Rivera](https://open.spotify.com/track/1FEciCtQ1G2eYXEcY6IO6x)
-- [Blame (feat. John Newman) by Calvin Harris, John Newman](https://open.spotify.com/track/07nH4ifBxUB4lZcsf44Brn)
+- [Love The Way You Lie by Eminem, Rihanna](https://open.spotify.com/track/15JINEqzVMv3SvJTAXAKED)
+- [Thinking out Loud by Ed Sheeran](https://open.spotify.com/track/34gCuhDGsG4bRPIf9bb02f)
+- [Halo by Beyoncé](https://open.spotify.com/track/4JehYebiI9JE8sR8MisGVb)
+- [Someone Like You by Adele](https://open.spotify.com/track/1zwMYTA5nlNjZxYrvBB2pV)
+- [So What by P!nk](https://open.spotify.com/track/4LyvsPgJtjUQQtw0FJ6Jys)
 
 _Powered by [TuneFeed](https://tunefeed.app)_
