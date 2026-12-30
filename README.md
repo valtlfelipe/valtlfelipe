@@ -10,10 +10,10 @@ I'm [Felipe](https://felipevm.com/), a Principal Software Engineer & Indie Dev.
 - **[open-southeners/ContainerApp](https://github.com/open-southeners/ContainerApp)** - Run, monitor, and manage Linux containers on your Mac from a native menu bar app and dashboard powered by Apple’s container (3 weeks ago)
 
 #### 🎧 Spotify recent tracks
-- [Love The Way You Lie by Eminem, Rihanna](https://open.spotify.com/track/15JINEqzVMv3SvJTAXAKED)
-- [Thinking out Loud by Ed Sheeran](https://open.spotify.com/track/34gCuhDGsG4bRPIf9bb02f)
-- [Halo by Beyoncé](https://open.spotify.com/track/4JehYebiI9JE8sR8MisGVb)
-- [Someone Like You by Adele](https://open.spotify.com/track/1zwMYTA5nlNjZxYrvBB2pV)
-- [So What by P!nk](https://open.spotify.com/track/4LyvsPgJtjUQQtw0FJ6Jys)
+- [Only One by Ian Storm, TWINNS](https://open.spotify.com/track/48Iln6lfR92o3YrOh0sRbw)
+- [Sign by DXSTN, ASTREA, Patrick Aretz](https://open.spotify.com/track/30aptYJDfoncLeDrWt5IGy)
+- [Pjanoo - Radio Edit by Eric Prydz](https://open.spotify.com/track/0F2BxpbxH8Yc3pLub48hrb)
+- [Take Me Away by Felipe Allenn](https://open.spotify.com/track/2E3QXAG99xvkOofyf7OBrP)
+- [Carry Me Away by Sevenkey](https://open.spotify.com/track/28bIdDaJFC3UEDqYVt6LXa)
 
 _Powered by [TuneFeed](https://tunefeed.app)_
