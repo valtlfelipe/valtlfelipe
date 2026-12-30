@@ -10,10 +10,10 @@ I'm [Felipe](https://felipevm.com/), a Principal Software Engineer & Indie Dev.
 - **[open-southeners/ContainerApp](https://github.com/open-southeners/ContainerApp)** - Run, monitor, and manage Linux containers on your Mac from a native menu bar app and dashboard powered by Apple’s container (3 weeks ago)
 
 #### 🎧 Spotify recent tracks
-- [Only One by Ian Storm, TWINNS](https://open.spotify.com/track/48Iln6lfR92o3YrOh0sRbw)
-- [Sign by DXSTN, ASTREA, Patrick Aretz](https://open.spotify.com/track/30aptYJDfoncLeDrWt5IGy)
-- [Pjanoo - Radio Edit by Eric Prydz](https://open.spotify.com/track/0F2BxpbxH8Yc3pLub48hrb)
-- [Take Me Away by Felipe Allenn](https://open.spotify.com/track/2E3QXAG99xvkOofyf7OBrP)
-- [Carry Me Away by Sevenkey](https://open.spotify.com/track/28bIdDaJFC3UEDqYVt6LXa)
+- [Loquito by Strobe, Mandé](https://open.spotify.com/track/1Odf1ANAotPDYy0OtJ2nTI)
+- [Thank You For Ruining My Life by Veriso](https://open.spotify.com/track/4lbbvmQ82j8JG0G8222cFE)
+- [Through The Storm by Mastik Lickers](https://open.spotify.com/track/1mDX8cyNfdJFGOL6J18lxB)
+- [RED MOON by Will Philips](https://open.spotify.com/track/4RjQqeaaPhZU46QtTD1cAj)
+- [Only Love by Ron van den Beuken](https://open.spotify.com/track/2qpYvImWjfxXwCnA8bVoJl)
 
 _Powered by [TuneFeed](https://tunefeed.app)_
